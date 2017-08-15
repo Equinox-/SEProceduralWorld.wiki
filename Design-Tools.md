@@ -31,11 +31,11 @@ Mount points can also be configured to no attach to the same mount point (so the
 The part manager builds information about mount points from the names of blocks.  The syntax for these blocks is `Dummy [Mount Type]:[Piece Type] [Mount Name] [optional arguments...]`.  These names can either be in the `CustomName` of the block (what's visible in the grid terminal) or the `Name` of the block (visible in the `.sbc` file).  Arguments are space separated, and take the form `[ArgumentName]:[ArgumentValue]`.
 
 #### Argument: Mount Direction
-The mount direction is a required argument that defines where the connecting block should go.  For connectors it's `Forward`, and for merge blocks it is `Right`.  For more information see [Advanced: Bias Directions]().  The mount direction is specified with `D:[Direction]`, where `[Direction]` is a `Base6Direction` (`Up`, `Down`, `Left`...).
+The mount direction is a required argument that defines where the connecting block should go.  For connectors it's `Forward`, and for merge blocks it is `Right`.  For more information see [Advanced: Bias Directions](https://github.com/Equinox-/SEProceduralWorld/wiki/Design-Tools#advanced-bias-directions).  The mount direction is specified with `D:[Direction]`, where `[Direction]` is a `Base6Direction` (`Up`, `Down`, `Left`...).
 For example, if my mount point block is a merge block I may name it `Dummy EquiHall:Top A D:Right`.
 
 #### Argument: Bias Directions
-The bias directions described in [Advanced: Bias Directions]() can be specified using the `B:[Direction]` and `B2:[Direction]` arguments.  For example the cockpit in (this example)[https://puu.sh/xazIF/d74f501f3a.png] could be named `Dummy EquiHallAdv:P A D:Forward B:Up`.
+The bias directions described in [Advanced: Bias Directions](https://github.com/Equinox-/SEProceduralWorld/wiki/Design-Tools#advanced-bias-directions) can be specified using the `B:[Direction]` and `B2:[Direction]` arguments.  For example the cockpit in (this example)[https://puu.sh/xazIF/d74f501f3a.png] could be named `Dummy EquiHallAdv:P A D:Forward B:Up`.
 
 #### Argument: Anchor Point
 Sometimes you want to put a mount point somewhere you really don't want a physical block.  The anchor point argument lets you translate the actual mount point relative to the block it's defined in.  It's written as `A:[XOffset]:[YOffset]:[ZOffset]` where all the offsets are in grid space.  Note: This is mainly used internally by the design tool's delegation feature.
