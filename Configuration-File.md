@@ -1,0 +1,1 @@
+The configuration file, `session.xml`, lets you setup your world in whatever way you want.
