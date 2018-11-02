@@ -1,4 +1,4 @@
-Description located [here](https://github.com/Equinox-/SEProceduralWorld/blob/master/ProceduralWorld/Voxels/Asteroids/MyObjectBuilder_AsteroidField.cs)
+Description located [here](https://github.com/Equinox-/SEProceduralWorld/blob/master/ProceduralWorld/Voxels/Asteroids/Ob_AsteroidField.cs)
 
 # Every asteroid field has....
 ### A Shape
